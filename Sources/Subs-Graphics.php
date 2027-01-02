@@ -1356,7 +1356,7 @@ function getSvgSize($filepath)
 	// If no unit is supplied, spec says unit defaults to px.
 	foreach (array('width', 'height') as $dimension)
 	{
-		if (preg_match("/\b$dimension\s*=\s*([\"'])\s*([\d.]+)([\D\S]*)\s*\\1/", $svg, $matches))
+		if (preg_match("/\b$dimension\s*=\s*([\"'])\s*([\d.]+)\s*([a-zA-Z%]*)\s*\\1/", $svg, $matches))
 		{
 			$$dimension = $matches[2];
 			$unit = !empty($matches[3]) ? $matches[3] : 'px';
