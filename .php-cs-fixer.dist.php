@@ -251,8 +251,9 @@ return (new PhpCsFixer\Config())
 		],
 		'heredoc_indentation' => ['indentation' => 'start_plus_one'],
 		'method_chaining_indentation' => true,
-		'no_spaces_around_offset' => [
-			'positions' => ['inside', 'outside'],
+		'spaces_around_offset' => [
+			'inside' => 'none',
+			'outside' => 'none'
 		],
 		'type_declaration_spaces' => [
 			'elements' => ['function', 'property'],
